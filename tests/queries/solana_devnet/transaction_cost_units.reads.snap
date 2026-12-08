@@ -1,0 +1,20 @@
+---
+source: tests/queries.rs
+---
+## json
+response 492480500..492480500 n=1 read_through=-
+read blocks blocks=492480500..492480500 cols=[number] block_column=number required=[number] -> rows=1
+read transactions blocks=492480500..492480500 cols=[block_number,compute_units_consumed,cost_units,transaction_index] block_column=block_number required=[compute_units_consumed,cost_units,transaction_index] items=[] window=492480500..492480500 -> rows=13
+read transactions blocks=492480500..492480500 cols=[block_number] block_column=block_number items=[] -> rows=13
+
+## json, page 256 KiB
+response 492480500..492480500 n=1 read_through=-
+read blocks blocks=492480500..492480500 cols=[number] block_column=number required=[number] -> rows=1
+read transactions blocks=492480500..492480500 cols=[block_number,compute_units_consumed,cost_units,transaction_index] block_column=block_number required=[compute_units_consumed,cost_units,transaction_index] items=[] window=492480500..492480500 -> rows=13
+read transactions blocks=492480500..492480500 cols=[block_number] block_column=block_number items=[] -> rows=13
+
+## arrow
+response 492480500..492480500 n=1
+read blocks blocks=492480500..492480500 cols=[number] block_column=number required=[number] -> rows=1
+read transactions blocks=492480500..492480500 cols=[block_number,compute_units_consumed,cost_units,transaction_index] block_column=block_number required=[compute_units_consumed,cost_units,transaction_index] items=[] window=492480500..492480500 -> rows=13
+read transactions blocks=492480500..492480500 cols=[block_number] block_column=block_number items=[] -> rows=13
