@@ -231,7 +231,7 @@ spread.
 
 `transactions.version`: `-1` renders as `"legacy"`, otherwise the number.
 `transactions.err`, `instructions.error`: `jsonVerbatim`.
-`transactions.fee`, `computeUnitsConsumed`, `balances.pre`/`post`,
+`transactions.fee`, `computeUnitsConsumed`, `costUnits`, `balances.pre`/`post`,
 `token_balances.preAmount`/`postAmount`, `rewards.lamports`/`postBalance`:
 `decimalString`. `transactions.transactionConfig`: a struct of
 `computeUnitLimit`, `heapSize`, `loadedAccountsDataSizeLimit` as numbers and
@@ -249,8 +249,8 @@ used by a filter does not make it a `system` column.
 
 `transactions`: `transactionIndex, version, accountKeys, addressTableLookups,
 numReadonlySignedAccounts, numReadonlyUnsignedAccounts, numRequiredSignatures,
-recentBlockhash, signatures, err, fee, computeUnitsConsumed, loadedAddresses,
-feePayer, hasDroppedLogMessages, transactionConfig`
+recentBlockhash, signatures, err, fee, computeUnitsConsumed, costUnits,
+loadedAddresses, feePayer, hasDroppedLogMessages, transactionConfig`
 
 `instructions`: `transactionIndex, instructionAddress, programId, accounts, data,
 d1, d2, d4, d8, error, computeUnitsConsumed, isCommitted, hasDroppedLogMessages`

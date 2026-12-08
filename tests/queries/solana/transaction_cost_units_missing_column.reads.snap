@@ -1,0 +1,11 @@
+---
+source: tests/queries.rs
+---
+## json
+response error: column 'cost_units' is not found in 'transactions'
+
+## json, page 256 KiB
+response error: column 'cost_units' is not found in 'transactions'
+
+## arrow
+response error: column 'cost_units' is not found in 'transactions'

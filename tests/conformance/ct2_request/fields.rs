@@ -354,6 +354,7 @@ const REFERENCE_FIELD_SURFACE: &[(&str, &str, &str, &[&str])] = &[
             "err",
             "fee",
             "computeUnitsConsumed",
+            "costUnits",
             "loadedAddresses",
             "feePayer",
             "hasDroppedLogMessages",
